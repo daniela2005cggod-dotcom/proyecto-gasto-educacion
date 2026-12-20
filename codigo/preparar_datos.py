@@ -1,7 +1,6 @@
 """Crea datos/hogares_educacion.csv.gz a partir de concentradohogar.dta (ENIGH 2024, INEGI).
 
-Sólo se ejecuta si se quiere rehacer el extracto: coloque concentradohogar.dta en datos/.
-El extracto conserva todos los hogares y sólo las columnas que usa el proyecto.
+Sólo se ejecuta si se quiere rehacer, colocar concentradohogar.dta en datos/.
 """
 from pathlib import Path
 import pandas as pd
