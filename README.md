@@ -92,7 +92,7 @@ El cuaderno escribe los cuadros y la figura en `resultados/`. No hay aleatorieda
 `preparar_datos.py` sólo hace falta para rehacer el extracto a partir de `concentradohogar.dta`.
 
 ## Declaración de uso de IA
-Usé Claude para ayudarme con partes del código, que me ayudara a encontrar con mayor rapidez las cifras a destacar entre mi trabajo y los resultados del INEGI, y a redactar mejor. Los números salen de ejecutar el código. Si bien me ayudó mucho hubieron momentos donde no me daba exactamente lo que necesitaba de acuerdo a la rúbrica de evaluación.
+Usé Claude para ayudarme con partes del código, que me ayudara a encontrar con mayor rapidez las cifras a destacar entre mi trabajo y los resultados del INEGI, que le diera un formato más formal al documento, y a redactar mejor. Los números salen de ejecutar el código. Si bien me ayudó mucho hubieron momentos donde no me daba exactamente lo que necesitaba de acuerdo a la rúbrica de evaluación.
 
 ## Contribuciones
 Realicé el trabajo completo de manera independiente.
