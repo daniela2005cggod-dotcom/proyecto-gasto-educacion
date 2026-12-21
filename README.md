@@ -122,8 +122,8 @@ No se sabe cuántos integrantes estudian y los grupos de edad son amplios. Las r
 Con Python 3.12:
 
 ```
-git clone [url]
-cd [carpeta]
+git clone https://github.com/daniela2005cggod-dotcom/proyecto-gasto-educacion
+cd proyecto-gasto-educacion
 pip install -r requirements.txt
 cd codigo
 jupyter nbconvert --to notebook --execute --inplace 01_gasto_educacion.ipynb
