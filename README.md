@@ -49,6 +49,26 @@ Supuestos estadísticos y evidencia:
 | Varianza constante de `ln y` | Que cambie con el ingreso | Se rechaza (Breusch-Pagan, LM = 210.4). Por eso se interpreta como gasto típico, no promedio |
 | Sin selección por no observables (ρ = 0) | Que lo que hace gastar también haga gastar más | No se prueba: no hay una restricción de exclusión creíble para Heckman |
 
+## Signos esperados y signos estimados
+
+Esta tabla se escribió antes y después de ver los resultados.
+
+| Variable | Signo esperado y razón | Probit (gastar) | Monto (ln gasto) | ¿Coincide? |
+|---|---|---|---|---|
+| Ingreso (log) | + : con más ingreso el hogar puede pagar colegiaturas, útiles y transporte | + | + | Sí |
+| Jefe con preparatoria o más | + : hogares con jefes más educados suelen valorar más la educación | + | + | Sí |
+| Jefa mujer | + : la literatura reporta mayor esfuerzo educativo en hogares con jefatura femenina (Rosas-Medina, 2024) | + | + | Sí |
+| Edad del jefe | − : jefes mayores tienen menos hijos en edad escolar | − | ≈ 0 | Sólo en la participación |
+| Menores de 12 | + : hay hijos que estudian | + | − | Sólo en la participación |
+| Integrantes de 12 a 64 | + : incluye jóvenes en bachillerato y universidad, que cuestan más | + | + | Sí |
+| Integrantes de 65 o más | 0 o − : no estudian, y ocupan parte del ingreso | + (pequeño) | − | Sólo en el monto |
+| Localidad rural | − : menor ingreso y menos oferta de escuelas privadas | − | − | Sí |
+
+**Lo que no coincidió.**
+- Los menores de 12 aumentan la probabilidad de gastar, pero se asocian con un monto menor. Una posible razón, que no probamos, es que los hogares con muchos niños pequeños tienen gastos escolares de primaria, que suelen ser menores. No observamos la edad de quienes estudian.
+- Los integrantes de 65 o más tienen un efecto pequeño y positivo en la participación, que no esperábamos y no exploramos.
+- La edad del jefe sólo importa para gastar o no, no para cuánto se gasta.
+  
 ## Comparación con la literatura
 
 Rosas-Medina (2024) estima curvas de Engel con la ENIGH 2020 usando un Tobit sobre el logaritmo del gasto educativo y concluye que la educación es un bien de lujo en México (elasticidad mayor a 1, que baja hacia 1 en los hogares de mayores ingresos).
