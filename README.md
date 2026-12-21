@@ -119,7 +119,8 @@ Usé Claude para ayudarme con partes del código, que me ayudara a encontrar con
 Realicé el trabajo completo de manera independiente.
 
 ## Referencias
-- Notas de Clase de Econometría I.
 - INEGI (2025). Reporte de resultados de la ENIGH 2024.
 - INEGI (2025). Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2024, base de datos «concentradohogar». https://www.inegi.org.mx/programas/enigh/nc/2024/default.html#microdatos. Consultado el 03/12/2026.
-- INEGI (2025). Descripción de la base de datos ENIGH 2024 (diccionario de variables). https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/microdatos/889463924494.pdf 
+- INEGI (2025). Descripción de la base de datos ENIGH 2024 (diccionario de variables). https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/microdatos/889463924494.pdf
+- Notas de Clase de Econometría I.
+- Rosas-Medina, P. I. (2024). Entre necesidades y lujos: el gasto educativo de los hogares en México. Revista Mexicana de Investigación Educativa, 29(102), 631-655. https://scielo.org.mx/pdf/rmie/v29n102/1405-6666-rmie-29-102-631.pdf
