@@ -49,6 +49,27 @@ Supuestos estadísticos y evidencia:
 | Varianza constante de `ln y` | Que cambie con el ingreso | Se rechaza (Breusch-Pagan, LM = 210.4). Por eso se interpreta como gasto típico, no promedio |
 | Sin selección por no observables (ρ = 0) | Que lo que hace gastar también haga gastar más | No se prueba: no hay una restricción de exclusión creíble para Heckman |
 
+## Comparación con la literatura
+
+Rosas-Medina (2024) estima curvas de Engel con la ENIGH 2020 usando un Tobit sobre el logaritmo del gasto educativo y concluye que la educación es un bien de lujo en México (elasticidad mayor a 1, que baja hacia 1 en los hogares de mayores ingresos).
+
+Signos. Coinciden con los que reporta ese artículo:
+
+| Variable | Signo en Rosas-Medina (2024) | Nuestro probit (gastar) | Nuestro monto (ln gasto) |
+|---|---|---|---|
+| Ingreso | + | + | + |
+| Escolaridad del jefe | + | + | + |
+| Jefa mujer | + | + | + |
+| Edad del jefe | − | − | ≈ 0 |
+| Tamaño del hogar | + | + (menores y de 12 a 64) | − con menores, + de 12 a 64 |
+
+Magnitud: no coincide. Nuestra elasticidad total es 0.67, menor que 1, lo que sugeriría un bien de necesidad. Posibles explicaciones, que no probamos todas:
+1. Ellos estiman un Tobit sobre el logaritmo del gasto. En nuestros datos el Tobit atribuye 65.7% del efecto a la participación, cuando el modelo de dos partes da alrededor de 14%, y predice mal la proporción que gasta (sección 10 del cuaderno). Un Tobit puede inflar la elasticidad.
+2. Ellos usan ingreso per cápita y tamaño del hogar. Nosotros usamos ingreso total y controlamos por integrantes por grupo de edad. Sin controles, nuestra elasticidad sube a 1.076 (cuadro de sensibilidad), así que el resultado depende de esa especificación.
+3. Usan 2020 y no 2024, recortan 5% de la distribución del ingreso y sólo jefes de 25 a 65 años.
+
+Por estas diferencias, no consideramos que los resultados se contradigan, sino que no son comparables directamente.
+
 ## Resultados principales
 El gasto típico es la media geométrica entre quienes gastan, multiplicada por la probabilidad de gastar.
 
